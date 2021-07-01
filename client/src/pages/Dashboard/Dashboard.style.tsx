@@ -1,9 +1,16 @@
 import styled from 'styled-components';
 
 export const DashboardWrapper = styled.section`
-  padding: 30px 0;
-  min-height: 100vh;
+  height: 100%;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+`;
+
+export const UploadStepsContainer = styled.div`
+  padding: 30px 40px;
+  width: 80%;
+  align-items: center;
+  background-color: ${p => p.theme.colors.offwhite};
+  box-shadow: ${p => p.theme.shadows.small};
 `;
